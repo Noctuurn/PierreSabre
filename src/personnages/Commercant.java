@@ -15,6 +15,6 @@ public class Commercant extends Humain {
 
     public void recevoir(int argent){
         gagnerArgent(argent);
-        parler(" sous ! Mille mercis généreux donateur !");
+        parler(argent + " sous ! Mille mercis généreux donateur !");
     }
 }
