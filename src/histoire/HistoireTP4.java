@@ -2,6 +2,7 @@ package histoire;
 
 import personnages.Commercant;
 import personnages.Humain;
+import personnages.Yakuza;
 
 public class HistoireTP4 {
     static void main() {
@@ -14,12 +15,16 @@ public class HistoireTP4 {
         Prof.acheter("Kimono",50);
 
         System.out.println("------- TEST COMMERÇANT -------");
-        Commercant Marchand = new Commercant("Marco",20);
-        Marchand.direBonjour();
-        Marchand.seFaireExtorquer();
-        Marchand.recevoir(15);
-        Marchand.boire();
+        Commercant marco = new Commercant("Marco",20);
+        marco.direBonjour();
+        marco.seFaireExtorquer();
+        marco.recevoir(15);
+        marco.boire();
 
+        System.out.println("------- TEST YAKUZA -------");
+        Yakuza yaku = new Yakuza("Yaku Le Noir",30,"Whisky","Warsong");
+        yaku.direBonjour();
+        yaku.extorquer(marco);
 
     }
 }
