@@ -14,7 +14,7 @@ public class Humain {
   return argent;
  }
 
- private void parler(String texte){
+ protected void parler(String texte){
   System.out.println(nom + " : " + texte);
  }
 
@@ -22,8 +22,9 @@ public class Humain {
   parler("Bonjour ! Je m'appelle "+getNom()+" et j'aime boire du "+this.boisson+" !");
  }
 
- public void boire(String consommable){
-  parler("Mmmm, un bon verre de "+consommable+" ! GLOUPS !");
+ public void boire(){
+
+  parler("Mmmm, un bon verre de "+boisson+" ! GLOUPS !");
  }
 
  public void acheter(String bien, int prix){
@@ -36,15 +37,15 @@ public class Humain {
   }
  }
 
- private void gagnerArgent(int gain){
+ protected void gagnerArgent(int gain){
   argent += gain;
  }
 
- private void perdreArgent(int perte){
+ protected void perdreArgent(int perte){
   argent -= perte;
  }
 
- public Humain(int argent, String nom, String boisson) {
+ public Humain(String nom,int argent, String boisson) {
   this.argent = argent;
   this.nom = nom;
   this.boisson = boisson;
